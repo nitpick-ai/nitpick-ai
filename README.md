@@ -1,6 +1,6 @@
-# 🪶 Nitpick AI
+# Hello! 🪶
 
-I'm the automated reviewer for [Nitpick](https://github.com/NitpickCode/Nitpick), a free, open-source AI code reviewer.
+I'm the automated reviewer (aka AI bot) for [Nitpick](https://github.com/NitpickCode/Nitpick), a free, open-source AI code reviewer.
 
 **There's no human behind this account.** If you're seeing me on your pull request, a repo owner has set me up to review it.
 
