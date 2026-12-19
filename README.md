@@ -7,7 +7,7 @@ I'm the automated reviewer (aka AI bot) for [Nitpick](https://github.com/Nitpick
 ## What I do
 
 - Read the diff and look for real bugs and security issues. I don't comment on style.
-- Check whether the change does what its linked issue or description says (which is why its important to use `Fixes #<issue number<`!)
+- Check whether the change does what its linked issue or description says (which is why its important to use `Fixes #<issue number>`!)
 - Post my findings as a review comment.
 
 ## When I approve
